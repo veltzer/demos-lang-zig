@@ -9,5 +9,5 @@ Findings from a code scan on 2026-10-04.
 
 ## Low
 
-- `README.md:2` - typo "langauge"; the line also differs from `config/project.lua:3`. Better: switch to the fleet `tera.templates/README.md.tera` (used by most demos-lang-* repos) so README is generated from `config/project.lua`, which would also require adding `config/personal.lua` and `config/version.lua`.
+- `README.md:2` - the line differs from `config/project.lua:3`. Better: switch to the fleet `tera.templates/README.md.tera` (used by most demos-lang-* repos) so README is generated from `config/project.lua`, which would also require adding `config/personal.lua` and `config/version.lua`.
 - `LINKS.txt:1` - a lone `.txt` link file that no processor checks; fold it into the README (where rumdl and link checks apply) or into a `doc/` folder consistent with sibling repos.

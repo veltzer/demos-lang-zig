@@ -1,3 +1,3 @@
 # demos-lang-zig
 
-Demos for the zig programming langauge
+Demos for the zig programming language
